@@ -43,8 +43,7 @@ https://morphe.software/add-source?github=ZoomSass/Mighty-Morphing
 - **Arctic Shift:** Restore uses Arthur Heitmann's [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) archive.
 
 ## Support
-If you'd like to support the project (mostly cat treats for my coding buddy): https://ko-fi.com/zoomsass
+- If you'd like to support the project (mostly cat treats for my coding buddy): https://ko-fi.com/zoomsass
 
 ## License
-
-Mighty Morphing Patches are licensed under the [GNU General Public License v3.0](LICENSE).
+- Mighty Morphing Patches are licensed under the [GNU General Public License v3.0](LICENSE).
