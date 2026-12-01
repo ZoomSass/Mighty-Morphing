@@ -40,7 +40,7 @@ https://morphe.software/add-source?github=ZoomSass/Mighty-Morphing
 - **Morphe:** The patcher these patches are built for.
 - **Patcheddit:** The collapsed replies fix and the login page fix are based on its patches.
 - **Infinity for Reddit:** Inline comment media reads Reddit's gallery and emoji data the same way it does.
-- **Arctic Shift** by Arthur Heitmann: Added restore functionality using Arctic Shift. https://github.com/ArthurHeitmann/arctic_shift
+- **Arctic Shift:** Restore uses Arthur Heitmann's [Arctic Shift](https://github.com/ArthurHeitmann/arctic_shift) archive.
 
 ## Support
 If you'd like to support the project (mostly cat treats for my coding buddy): https://ko-fi.com/zoomsass
