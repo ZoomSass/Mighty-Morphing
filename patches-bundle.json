@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-12-03T13:24:02",
-  "description": "## [1.7.1](https://github.com/ZoomSass/Mighty-Morphing/compare/v1.7.0...v1.7.1) (2026-12-03)\n\n### 🐛 Bug Fixes\n\n* Added Streamable inline preview support. ([bd0ab6b](https://github.com/ZoomSass/Mighty-Morphing/commit/bd0ab6bdc5aeb1207be1af9e4408f82611a6fa19))",
-  "download_url": "https://github.com/ZoomSass/Mighty-Morphing/releases/download/v1.7.1/patches-1.7.1.mpp",
+  "created_at": "2026-12-03T13:34:10",
+  "description": "## [1.7.2](https://github.com/ZoomSass/Mighty-Morphing/compare/v1.7.1...v1.7.2) (2026-12-03)\n\n### 🐛 Bug Fixes\n\n* Added Streamable inline preview support. ([10405a2](https://github.com/ZoomSass/Mighty-Morphing/commit/10405a2e39de4ed9cf6b4a03e32257d4d9d87d26))",
+  "download_url": "https://github.com/ZoomSass/Mighty-Morphing/releases/download/v1.7.2/patches-1.7.2.mpp",
   "signature_download_url": "",
-  "version": "1.7.1"
+  "version": "1.7.2"
 }
