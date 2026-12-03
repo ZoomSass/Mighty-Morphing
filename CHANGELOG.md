@@ -1,3 +1,9 @@
+## [1.7.1](https://github.com/ZoomSass/Mighty-Morphing/compare/v1.7.0...v1.7.1) (2026-12-03)
+
+### 🐛 Bug Fixes
+
+* Added Streamable inline preview support. ([bd0ab6b](https://github.com/ZoomSass/Mighty-Morphing/commit/bd0ab6bdc5aeb1207be1af9e4408f82611a6fa19))
+
 ## [1.7.0](https://github.com/ZoomSass/Mighty-Morphing/compare/v1.6.1...v1.7.0) (2026-12-01)
 
 ### 🐛 Bug Fixes
